@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Produksi Smart-Tech - Layanan Teknologi Profesional</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        /* Menggunakan font Inter sebagai default */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom class untuk transisi halus */
+        .smooth-transition {
+            transition: all 0.3s ease-in-out;
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgb(20 184 166 / 0.5);
+        }
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            will-change: opacity, transform;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-300">
+
+    <!-- Header & Navigasi -->
+    <header id="header" class="bg-gray-800/70 backdrop-blur-sm shadow-lg shadow-teal-900/20 sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-teal-400 hover:text-teal-300 smooth-transition">
+                Smart-Tech
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#hero" class="text-gray-300 hover:text-teal-300 smooth-transition">Beranda</a>
+                <a href="#layanan" class="text-gray-300 hover:text-teal-300 smooth-transition">Layanan</a>
+                <a href="#tentang-kami" class="text-gray-300 hover:text-teal-300 smooth-transition">Tentang Kami</a>
+                <a href="#kontak" class="text-gray-300 hover:text-teal-300 smooth-transition">Kontak</a>
+            </div>
+            <!-- Tombol Menu Mobile -->
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none text-gray-300">
+                <i data-feather="menu"></i>
+            </button>
+        </nav>
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 pb-4">
+            <a href="#hero" class="block text-center py-2 px-4 text-sm text-gray-300 hover:bg-gray-700">Beranda</a>
+            <a href="#layanan" class="block text-center py-2 px-4 text-sm text-gray-300 hover:bg-gray-700">Layanan</a>
+            <a href="#tentang-kami" class="block text-center py-2 px-4 text-sm text-gray-300 hover:bg-gray-700">Tentang Kami</a>
+            <a href="#kontak" class="block text-center py-2 px-4 text-sm text-gray-300 hover:bg-gray-700">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="bg-gradient-to-br from-gray-900 via-gray-900 to-teal-900 text-white">
+            <div class="container mx-auto px-6 py-24 md:py-32 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4 text-glow">Inovasi Teknologi dari Siswa untuk Anda</h1>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-8">Unit Produksi Smart-Tech menghadirkan layanan teknis profesional yang dikerjakan oleh talenta muda berbakat dari sekolah kami.</p>
+                <a href="#kontak" class="bg-teal-500 text-white font-bold py-3 px-8 rounded-full hover:bg-teal-600 smooth-transition shadow-lg shadow-teal-500/40 hover:shadow-teal-400/60">Hubungi Kami Sekarang</a>
+            </div>
+        </section>
+
+        <!-- Layanan Section -->
+        <section id="layanan" class="py-20 fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Layanan Unggulan Kami</h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl mx-auto">Kami menyediakan solusi digital untuk membantu kebutuhan bisnis dan personal Anda.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Kartu Layanan 1 -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-lg hover:shadow-teal-500/30 hover:-translate-y-2 smooth-transition border border-gray-700 hover:border-teal-500">
+                        <div class="bg-teal-900/50 text-teal-400 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                            <i data-feather="code" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Pengembangan Website</h3>
+                        <p class="text-gray-400">Membangun website modern, responsif, dan fungsional untuk profil perusahaan, portofolio, atau toko online.</p>
+                    </div>
+                    <!-- Kartu Layanan 2 -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-lg hover:shadow-teal-500/30 hover:-translate-y-2 smooth-transition border border-gray-700 hover:border-teal-500">
+                        <div class="bg-green-900/50 text-green-400 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                            <i data-feather="pen-tool" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Desain Grafis</h3>
+                        <p class="text-gray-400">Pembuatan logo, brosur, poster, dan konten media sosial yang menarik untuk meningkatkan brand Anda.</p>
+                    </div>
+                    <!-- Kartu Layanan 3 -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-lg hover:shadow-teal-500/30 hover:-translate-y-2 smooth-transition border border-gray-700 hover:border-teal-500">
+                         <div class="bg-purple-900/50 text-purple-400 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                            <i data-feather="video" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Jasa Video Editing</h3>
+                        <p class="text-gray-400">Mengedit video untuk kebutuhan promosi, dokumentasi, maupun konten kreatif dengan hasil yang profesional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang Kami Section -->
+        <section id="tentang-kami" class="bg-gray-800 py-20 fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                         <img src="https://placehold.co/600x400/14B8A6/FFFFFF?text=Tim+Smart-Tech" alt="Tim Smart-Tech" class="rounded-xl shadow-lg shadow-teal-900/40 w-full">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Tentang Smart-Tech</h2>
+                        <p class="text-gray-400 mb-4">Smart-Tech adalah unit produksi yang diinisiasi oleh siswa-siswi berbakat di bidang teknologi. Di bawah bimbingan guru profesional, kami berkomitmen untuk memberikan hasil kerja berkualitas tinggi sekaligus menjadi wadah pengembangan skill praktis bagi para siswa.</p>
+                        <p class="text-gray-400">Misi kami adalah menjembatani dunia pendidikan dengan industri, menciptakan karya nyata yang bermanfaat bagi masyarakat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak" class="py-20 fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Hubungi Kami</h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl mx-auto">Punya ide proyek? Jangan ragu untuk mendiskusikannya dengan kami.</p>
+                </div>
+                <div class="max-w-3xl mx-auto bg-gray-800 p-8 md:p-12 rounded-xl shadow-lg shadow-teal-900/30 border border-gray-700">
+                    <form id="contact-form">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-300 font-medium mb-2">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 text-white" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-300 font-medium mb-2">Alamat Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 text-white" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-300 font-medium mb-2">Pesan Anda</label>
+                            <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 text-white" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-teal-500 text-white font-bold py-3 px-8 rounded-full hover:bg-teal-600 smooth-transition w-full md:w-auto shadow-lg shadow-teal-500/40 hover:shadow-teal-400/60">Kirim Pesan</button>
+                        </div>
+                    </form>
+                    <div id="form-status" class="text-center mt-4"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-teal-900/50">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Unit Produksi Smart-Tech. Dibuat dengan ❤️ oleh Siswa.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inisialisasi Feather Icons
+        feather.replace();
+
+        // Logika untuk Mobile Menu
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Menutup menu mobile setelah link diklik
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Logika untuk Form Kontak
+        const contactForm = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Mencegah form dikirim secara default
+
+            // Simulasi pengiriman form
+            formStatus.innerHTML = '<p class="text-green-400">Terima kasih! Pesan Anda telah kami terima.</p>';
+            
+            // Mengosongkan form setelah 3 detik
+            setTimeout(() => {
+                contactForm.reset();
+                formStatus.innerHTML = '';
+            }, 3000);
+        });
+
+        // Logika untuk animasi fade-in saat scroll
+        const sections = document.querySelectorAll('.fade-in-section');
+        const options = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) {
+                    return;
+                }
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            });
+        }, options);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+    </script>
+
+</body>
+</html>
+
+
